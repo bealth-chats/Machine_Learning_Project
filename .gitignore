@@ -1,0 +1,4 @@
+ml/model.joblib
+ml/scaler.joblib
+backend/node_modules
+frontend/node_modules
